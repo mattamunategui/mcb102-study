@@ -1,7 +1,7 @@
-import { HUB } from '../hub.js?v=5a54a7183f';
-import { h, md, mdInline, figureEl, resourceEl, fill, put } from '../lib/render.js?v=5a54a7183f';
-import * as store from '../lib/store.js?v=5a54a7183f';
-import { setChatContext } from '../lib/chat.js?v=5a54a7183f';
+import { HUB } from '../hub.js?v=097f3bf296';
+import { h, md, mdInline, figureEl, resourceEl, fill, put } from '../lib/render.js?v=097f3bf296';
+import * as store from '../lib/store.js?v=097f3bf296';
+import { setChatContext } from '../lib/chat.js?v=097f3bf296';
 
 const PRIO = { 1: 'Not in the slides' };
 export const GSI_LEVEL = { 3: 'Exam question', 2: 'Emphasized', 1: 'Covered' };

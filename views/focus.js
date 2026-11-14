@@ -1,6 +1,6 @@
-import { HUB } from '../hub.js?v=5a54a7183f';
-import { h, put } from '../lib/render.js?v=5a54a7183f';
-import { flash } from './memorize.js?v=5a54a7183f';
+import { HUB } from '../hub.js?v=097f3bf296';
+import { h, put } from '../lib/render.js?v=097f3bf296';
+import { flash } from './memorize.js?v=097f3bf296';
 
 /** All topics across focus pages (optionally for one page), with their page. */
 export function focusTopics(ctx, pageId = null) {
