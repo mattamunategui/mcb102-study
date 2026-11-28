@@ -1,7 +1,7 @@
-import { HUB } from '../hub.js?v=097f3bf296';
-import { h, applyTheme, fill, put } from '../lib/render.js?v=097f3bf296';
-import * as store from '../lib/store.js?v=097f3bf296';
-import { keyHint, setKey, clearKey, testKey } from '../lib/chat.js?v=097f3bf296';
+import { HUB } from '../hub.js?v=fefb7ed083';
+import { h, applyTheme, fill, put } from '../lib/render.js?v=fefb7ed083';
+import * as store from '../lib/store.js?v=fefb7ed083';
+import { keyHint, setKey, clearKey, testKey } from '../lib/chat.js?v=fefb7ed083';
 
 export function render(ctx) {
   document.title = 'Settings · ' + HUB.short;
