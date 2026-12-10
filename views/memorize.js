@@ -1,6 +1,6 @@
-import { HUB } from '../hub.js?v=9f2f69f0f3';
-import { h, md, mdInline, figureEl, plain, fill, put } from '../lib/render.js?v=9f2f69f0f3';
-import * as store from '../lib/store.js?v=9f2f69f0f3';
+import { HUB } from '../hub.js?v=0f914a12e3';
+import { h, md, mdInline, figureEl, plain, fill, put } from '../lib/render.js?v=0f914a12e3';
+import * as store from '../lib/store.js?v=0f914a12e3';
 
 const FIELD_NAMES = { three: '3-letter code', one: '1-letter code', cls: 'class', class: 'class', group: 'category', doubleBonds: 'number of double bonds', notation: 'C:DB notation', pKaR: 'side-chain pKa', figure: 'structure' };
 const ID_KEYS = ['name', 'title', 'topic', 'term', 'item'];
