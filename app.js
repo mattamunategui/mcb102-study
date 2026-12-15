@@ -1,18 +1,18 @@
-import { HUB } from './hub.js?v=ed37c24766';
-import { unlock, WrongPasscode } from './lib/crypto.js?v=ed37c24766';
-import * as store from './lib/store.js?v=ed37c24766';
-import { h, applyTheme, md } from './lib/render.js?v=ed37c24766';
-import { mountChat, unmountChat } from './lib/chat.js?v=ed37c24766';
+import { HUB } from './hub.js?v=b7fbce1cfa';
+import { unlock, WrongPasscode } from './lib/crypto.js?v=b7fbce1cfa';
+import * as store from './lib/store.js?v=b7fbce1cfa';
+import { h, applyTheme, md } from './lib/render.js?v=b7fbce1cfa';
+import { mountChat, unmountChat } from './lib/chat.js?v=b7fbce1cfa';
 
 const VIEWS = {
-  '': () => import('./views/home.js?v=ed37c24766'),
-  m: () => import('./views/module.js?v=ed37c24766'),
-  focus: () => import('./views/focus.js?v=ed37c24766'),
-  max: () => import('./views/playbook.js?v=ed37c24766'),
-  practice: () => import('./views/practice.js?v=ed37c24766'),
-  memorize: () => import('./views/memorize.js?v=ed37c24766'),
-  exam: () => import('./views/exam.js?v=ed37c24766'),
-  settings: () => import('./views/settings.js?v=ed37c24766'),
+  '': () => import('./views/home.js?v=b7fbce1cfa'),
+  m: () => import('./views/module.js?v=b7fbce1cfa'),
+  focus: () => import('./views/focus.js?v=b7fbce1cfa'),
+  max: () => import('./views/playbook.js?v=b7fbce1cfa'),
+  practice: () => import('./views/practice.js?v=b7fbce1cfa'),
+  memorize: () => import('./views/memorize.js?v=b7fbce1cfa'),
+  exam: () => import('./views/exam.js?v=b7fbce1cfa'),
+  settings: () => import('./views/settings.js?v=b7fbce1cfa'),
 };
 
 const app = document.getElementById('app');
